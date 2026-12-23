@@ -93,3 +93,13 @@ Frontend app opens at `http://localhost:3000`, API docs at `http://localhost:800
 - `docs/BUILD_PROCESS.md` - full rebuild and verification log
 - `docs/DEPLOYMENT.md` - local + production + Vercel deployment guidance
 - `docs/SUMMARY.md` - architecture and current implementation summary
+
+## Agent skill
+
+`skill/snag-spec/` packages this app as a `SKILL.md` agent skill (Claude Code, Codex, Cursor and other
+SKILL.md-compatible agents) with a zero-dependency Node CLI that keeps data in one local JSON file and
+makes no network calls. The skill is standalone; its defect taxonomy and remedy periods mirror `database/seed_data.sql` and the backend's template fallback.
+
+- Try it: `node skill/snag-spec/scripts/snagspec.mjs --help`
+- Test: `cd skill; npm test`
+- Package for a marketplace: `cd skill; npm run package` → `skill/dist/snag-spec-skill.zip` (SKILL.md at the zip root)
