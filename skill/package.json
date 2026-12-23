@@ -1,0 +1,11 @@
+{
+  "name": "snag-spec-skill",
+  "private": true,
+  "type": "module",
+  "description": "Snag-to-Spec as an agent skill (SKILL.md + zero-dependency Node CLI).",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "cd snag-spec && rm -f ../dist/snag-spec-skill.zip && mkdir -p ../dist && zip -r -X ../dist/snag-spec-skill.zip SKILL.md scripts references -x '*.DS_Store'"
+  },
+  "engines": { "node": ">=18.17" }
+}

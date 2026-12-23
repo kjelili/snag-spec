@@ -2,3 +2,15 @@
 .env.*
 !.env.example
 frontend/.env
+
+# Dependencies, builds and local data (node_modules was previously committed)
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Agent skill build output and local skill data
+skill/dist/
+.snagspec/
